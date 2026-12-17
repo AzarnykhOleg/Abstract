@@ -11,5 +11,6 @@
     "book-layout",
     "ZoteroHighlights"
   ],
-  "nativeMenus": true
+  "nativeMenus": true,
+  "showRibbon": true
 }
